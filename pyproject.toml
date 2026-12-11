@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ftb-quests-zh-tw"
+version = "0.1.0"
+description = "Translate FTB Quests SNBT locale data into Traditional Chinese for Taiwan"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+ftb-quest-zh = "ftb_quest_zh.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ftb_quest_zh*"]

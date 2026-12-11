@@ -1,0 +1,12 @@
+{
+	# Original demo fixture
+	file.title: "Workshop Quest Book"
+	chapter.0011223344556677.title: "&6Getting Started"
+	quest.1122334455667788.title: "Your First Workbench"
+	quest.1122334455667788.quest_desc: [
+		"Craft a &eCrafting Table&r with minecraft:oak_planks."
+		"Bring %1$s to {player}."
+		"{@pagebreak}"
+		"Leave a sign that says \"Workshop\"."
+	]
+}

@@ -1,0 +1,12 @@
+{
+	# Original demo fixture
+	file.title: "工坊任務書"
+	chapter.0011223344556677.title: "&6初入工坊"
+	quest.1122334455667788.title: "你的第一座工作台"
+	quest.1122334455667788.quest_desc: [
+		"製作一座&e工作台&r，材料為 minecraft:oak_planks。"
+		"把 %1$s 帶給 {player}。"
+		"{@pagebreak}"
+		"放置一塊寫著「工坊」的告示牌。"
+	]
+}
